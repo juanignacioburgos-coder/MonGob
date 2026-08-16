@@ -1,0 +1,6 @@
+{
+  "name": "MonitorGob - Monitoreo Político Chile",
+  "description": "Plataforma de seguimiento, monitoreo político, gabinete gubernamental, proyectos de ley y análisis de gestión pública en Chile.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
